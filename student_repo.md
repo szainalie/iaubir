@@ -5,7 +5,7 @@ https://github.com/Mrs-kiani/Special_Topics
 امید فضلی نژاد https://github.com/fane0011/mabahes-vizhe-1
 Hossein Behdani https://github.com/HosseinBehdani/mabahes-vizhe
 https://github.com/zahra-azd/mabahes-vizheh1  (زهراعلیزاده)
-(محمدرضا زینعلی) (https://github.com/mohamadreza2780/special-topics)
+(محمدرضا زینلی) (https://github.com/mohamadreza2780/special-topics)
 
 محمدمهدی مسلم (https://github.com/sabrsbz/Mabahes-v.git)
 امیر حسین ناصری (https://github.com/amirnsry1383-source/mabaheth-vizeh)
