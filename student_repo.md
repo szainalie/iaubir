@@ -24,4 +24,4 @@ https://github.com/zahra-azd/Internet-Engineering.git (زهراعلیزاده -�
 مبین مطهری فر(https://github.com/MobinMotaharifar/mohandesi-internet)
 عادله حسینی گل (https://github.com/Adeleh-Hosseini/University-Exercises-Mohandesi-Enternet)
 
-- ستایش ترابی — [بازی حدس عدد](https://github.com/seetaayeesh/number-guessing-game)، [رمز سزار](https://github.com/seetaayeesh/caesar-cipher)، [تحلیل‌گر متن](https://github.com/seetaayeesh/text-analyzer)، [مدیریت نمرات دانشجویان](https://github.com/seetaayeesh/student-grade-management)، [تحلیل‌گر ورود کاربران](https://github.com/seetaayeesh/user-login-analyzer)
+- ستایش ترابی — [بازی حدس عدد](https://github.com/seetaayeesh/number-guessing-game)، [رمز سزار](https://github.com/seetaayeesh/caesar-cipher)، [تحلیل‌گر متن](https://github.com/seetaayeesh/text-analyzer)، [مدیریت نمرات دانشجویان](https://github.com/seetaayeesh/student-grade-management)، [تحلیل‌گر ورود کاربران](https://github.com/seetaayeesh/user-login-analyzer)، [مدیریت یادداشت‌ها](https://github.com/seetaayeesh/notes-manager)، [تحلیل‌گر لاگ](https://github.com/seetaayeesh/log-analyzer)
